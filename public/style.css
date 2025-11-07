@@ -1,0 +1,77 @@
+*{
+    margin-left: 10px;
+}
+
+.chat{
+    height : 250px;
+    width : 300px;
+    background-color : #A084CA;
+    padding :3px 14px;
+    border:4px solid black;
+    border-radius: 20px;
+    display : inline-block;
+    
+
+}
+.msg{
+    background-color:#dcc0cb;
+}
+.to{
+ background-color: #dcc0cb;
+}
+
+.from{
+    margin-top: 10px;
+    background-color: #dcc0cb;
+}
+.date{
+    background-color: rgb(233, 248, 160);
+}
+.newform{
+     height : 270px;
+    width : 300px;
+    background-color : #ba92f7;
+    padding :3px 14px;
+    border:4px solid black;
+    border-radius: 20px;
+    display : inline-block;
+}
+.bg{
+ background-color: #d9b1f0;
+}
+
+.bgbtn{
+    background-color: #9a75d2;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.newbtn{
+    padding: 2px 5px;
+    font-weight: 600;
+    background-color: #efcefb;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.formbtn{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.lastbtn{
+     padding: 2px 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: #efcefb;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.editform{
+    height : 230px;
+    width : 300px;
+    background-color : #ba92f7;
+    padding :3px 10px;
+    border:4px solid black;
+    border-radius: 20px;
+    display : inline-block;
+}
